@@ -1,6 +1,6 @@
 Technology Choices
 
-![Server drawing](https://drive.google.com/open?id=1fVrJ2VSink6Uj7KN9gUp19JSkagugXyq)
+![Server drawing](https://drive.google.com/file/d/1fVrJ2VSink6Uj7KN9gUp19JSkagugXyq/view?usp=sharing)
 
 Much of this is motivated on the idea of decoupling different parts of the application so that if something changes, other pieces are not effected. 
 
