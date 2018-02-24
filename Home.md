@@ -1,6 +1,6 @@
 Technology Choices
 
-![Server drawing](https://drive.google.com/file/d/1fVrJ2VSink6Uj7KN9gUp19JSkagugXyq/view?usp=sharing)
+![Server drawing](https://github.com/DataKind-DC/homelessness-service-navigator/blob/master/docs/server_sketch.jpg)
 
 Much of this is motivated on the idea of decoupling different parts of the application so that if something changes, other pieces are not effected. 
 
